@@ -1,0 +1,25 @@
+{
+  "name": "web-testing-lab-v10",
+  "version": "1.0.0",
+  "description": "Лабораторна робота № 8 з дисципліни «WEB-програмування» (Варіант 10: Вебінари, назва 5–100 символів)",
+  "type": "module",
+  "private": true,
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:e2e": "playwright test",
+    "test:e2e:report": "playwright show-report"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.49.1",
+    "supertest": "^7.0.0",
+    "vitest": "^2.1.8"
+  }
+}

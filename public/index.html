@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Менеджер вебінарів</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <h1>Менеджер вебінарів</h1>
+      <p class="subtitle">Облік запланованих і проведених вебінарів (Варіант 10)</p>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="card" aria-labelledby="form-heading">
+      <h2 id="form-heading">Додати вебінар</h2>
+      <form id="webinar-form" novalidate>
+        <div class="field-group">
+          <label for="webinar-title">Назва вебінару</label>
+          <input
+            id="webinar-title"
+            name="title"
+            type="text"
+            autocomplete="off"
+            aria-describedby="title-hint title-counter"
+            placeholder="Наприклад: Тестування вебдодатків на Node.js"
+          >
+          <div class="hint-row">
+            <span id="title-hint" class="hint">
+              Від 5 до 100 символів (після видалення крайніх пробілів).
+            </span>
+            <span id="title-counter" class="counter" aria-live="off">0 / 100</span>
+          </div>
+        </div>
+        <button id="submit-btn" type="submit" class="btn btn-primary">Додати вебінар</button>
+      </form>
+      <p id="status" class="status" role="status" aria-live="polite"></p>
+    </section>
+
+    <section class="card" aria-labelledby="list-heading">
+      <h2 id="list-heading">Список вебінарів</h2>
+      <p id="empty-state" class="empty-state">Список вебінарів порожній.</p>
+      <ul id="webinars" class="webinar-list" aria-label="Список вебінарів"></ul>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>Навчальний вебзастосунок для лабораторної роботи № 8 — дані зберігаються в оперативній пам’яті сервера.</p>
+    </div>
+  </footer>
+
+  <script type="module" src="/app.js"></script>
+</body>
+</html>
